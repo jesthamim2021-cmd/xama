@@ -1,0 +1,16 @@
+{
+  "xama": {
+    "password": "bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1798202985.900158
+  },
+  "admin": {
+    "password": "81b694bc572f4ffd1321585b58b51a96a4b15611c132b3bd14daece5256a9ebf",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1798202985.9222846
+  }
+}
